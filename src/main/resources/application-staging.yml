@@ -1,0 +1,15 @@
+spring:
+  config:
+    import: configserver:${CONFIG_SERVER_URL:http://config-server:8888}
+  cloud:
+    config:
+      profile: staging
+      fail-fast: true
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://postgres:5432/domain_db_staging}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+
+logging:
+  level:
+    io.vincere: INFO

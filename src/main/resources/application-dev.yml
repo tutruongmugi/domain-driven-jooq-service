@@ -1,0 +1,15 @@
+spring:
+  config:
+    import: optional:configserver:http://localhost:8888
+  cloud:
+    config:
+      profile: dev
+  datasource:
+    url: jdbc:postgresql://localhost:5432/domain_db_dev
+    username: postgres
+    password: postgres
+
+logging:
+  level:
+    io.vincere: DEBUG
+    org.springframework.web: DEBUG

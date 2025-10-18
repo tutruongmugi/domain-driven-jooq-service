@@ -1,0 +1,12 @@
+spring:
+  cloud:
+    config:
+      enabled: false
+  datasource:
+    driver-class-name: org.postgresql.Driver
+  flyway:
+    enabled: true
+
+logging:
+  level:
+    io.vincere: DEBUG
